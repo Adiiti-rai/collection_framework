@@ -2,7 +2,7 @@
 
 package Collection_package;
 import java.util.*;
-public class collection_interface1 {
+public class Collection_interface1 {
     public static void main(String[] args){
         //size()
         Collection<Integer>c1= new ArrayList<>();

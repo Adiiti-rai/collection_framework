@@ -2,7 +2,7 @@
 //collection Methods---- .add() and .addAll()
 package Collection_package;
 import java.util.*;
-public class collection_interface {
+public class Collection_interface {
     public static void main(String[] args){
         //add()
         Collection<String>c1= new ArrayList<>();

@@ -1,4 +1,6 @@
-package Collection_package;
+//convert  arrayList into array
+
+package ArrayList;
 import java.util.*;
 public class ArrayList_to_Array {
     public static void main(String[] args){
@@ -11,7 +13,7 @@ public class ArrayList_to_Array {
         System.out.println("print the ArrayList:"+list);
         //convert the arrayList into array
         String[]arr= new String[list.size()];
-        list.toArray(arr);
+        list.toArray(arr);// convert list into array.
         for(String array:arr){
             System.out.println("convert the arrayLIst into the array:"+array);
         }
